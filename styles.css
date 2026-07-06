@@ -1,0 +1,35 @@
+:root{
+  --bg:#f4f7fb;
+  --surface:#ffffff;
+  --text:#1f2937;
+  --muted:#6b7280;
+  --primary:#2563eb;
+  --primary-strong:#1d4ed8;
+  --accent:#10b981;
+  --danger:#ef4444;
+  --border:#e5e7eb;
+}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center;padding:2rem}
+.container{width:min(680px,100%);background:var(--surface);border:1px solid var(--border);border-radius:24px;box-shadow:0 20px 60px rgba(15,23,42,0.08);padding:2rem}
+header{margin-bottom:1.5rem;text-align:center}
+header h1{margin:0;font-size:clamp(2rem,2.5vw,2.8rem)}
+header p{margin:.75rem auto 0;max-width:36rem;color:var(--muted)}
+.display-panel{display:grid;gap:1.15rem}
+.time-display{font-size:clamp(2rem,4vw,4rem);font-feature-settings:'tnum' 1;letter-spacing:.02em;text-align:center;padding:1.5rem 1rem;background:linear-gradient(180deg,rgba(37,99,235,.08),rgba(37,99,235,.02));border-radius:20px;box-shadow:inset 0 1px 0 rgba(255,255,255,.7)}
+.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:.85rem}
+.btn{min-width:96px;border:none;border-radius:999px;padding:.85rem 1.25rem;font-size:1rem;font-weight:600;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease;color:#fff}
+.btn:hover{transform:translateY(-1px);box-shadow:0 12px 20px rgba(37,99,235,.18)}
+.btn:disabled{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-primary{background:var(--primary)}
+.btn-secondary{background:var(--accent)}
+.btn-reset{background:var(--danger)}
+.laps-panel{margin-top:1.75rem}
+.laps-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:.85rem}
+.laps-header h2{margin:0;font-size:1.1rem}
+.laps-header span{color:var(--muted)}
+.laps-list{list-style:none;margin:0;padding:0;display:grid;gap:.5rem}
+.laps-list li{padding:.9rem 1rem;border:1px solid var(--border);border-radius:16px;background:#fafbff;display:grid;grid-template-columns:auto min-content;gap:1rem;align-items:center}
+.lap-label{font-size:.95rem;color:var(--muted)}
+.lap-time{font-family:ui-monospace,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace;font-weight:700}
+@media (max-width:520px){.controls{flex-direction:column}.btn{width:100%;max-width:none}}
